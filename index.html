@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pustimarg - The Path of Grace</title>
+    <style>
+        :root {
+            --deep-orange: #E65100;
+            --main-orange: #FF9800;
+            --light-orange: #FFF3E0;
+            --gold: #FFD700;
+            --text-dark: #3E2723;
+            --soft-white: #FFFFFF;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
+        body { background-color: var(--light-orange); color: var(--text-dark); line-height: 1.6; }
+
+        header {
+            background-color: var(--deep-orange);
+            color: white;
+            padding: 2.5rem 1rem;
+            text-align: center;
+            border-bottom: 6px solid var(--gold);
+        }
+
+        nav {
+            background-color: var(--main-orange);
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 10px;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            font-weight: bold;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 30px;
+            background: var(--soft-white);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        section { display: none; animation: fadeIn 0.4s ease-in; }
+        section.active { display: block; }
+
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        h2 { color: var(--deep-orange); border-left: 5px solid var(--gold); padding-left: 15px; margin-bottom: 25px; }
+
+        .grid-layout {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #fff8f0, #ffe0b2);
+            border: 1px solid var(--main-orange);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .location-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        .location-table th, .location-table td { text-align: left; padding: 12px; border-bottom: 1px solid #ffe0b2; }
+        .location-table th { background-color: var(--main-orange); color: white; }
+
+        .buy-btn {
+            display: inline-block;
+            background: var(--deep-orange);
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            margin-top: 15px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        footer { text-align: center; padding: 30px; background-color: var(--deep-orange); color: white; margin-top: 50px; }
+
+        @media (max-width: 600px) {
+            nav { flex-direction: column; align-items: center; }
+            .container { padding: 15px; margin: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>PUSTIMARG</h1>
+    <p>Shuddhadvaita Brahmavada - The Journey of a Divine Soul</p>
+</header>
+
+<nav>
+    <a href="#" onclick="showPage('home')">Home</a>
+    <a href="#" onclick="showPage('about')">Vallabhacharya</a>
+    <a href="#" onclick="showPage('shrinathji')">Shri Nathji</a>
+    <a href="#" onclick="showPage('havelis')">Major Havelis</a>
+    <a href="#" onclick="showPage('calendar')">Utsav Calendar</a>
+    <a href="#" onclick="showPage('shop')">Shop</a>
+    <a href="#" onclick="showPage('philosophy')">Philosophy</a>
+</nav>
+
+<div class="container">
+
+    <section id="home" class="active">
+        <div style="text-align: center; padding: 40px; background: var(--main-orange); color: white; border-radius: 8px;">
+            <h1>Jai Shri Krishna</h1>
+            <p>Welcome to the digital home of the Path of Grace.</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>Shri Vallabhacharya</h2>
+        <p>The Great Philosopher who founded Pustimarg and taught the path of total surrender (Sharanagati).</p>
+    </section>
+
+    <section id="shrinathji">
+        <h2>Shri Nathji</h2>
+        <div style="text-align: center;">
+            <img src="shrinathji.jpg" alt="Shri Nathji" style="width: 100%; max-width: 500px; border: 5px solid var(--gold); border-radius: 10px;">
+        </div>
+    </section>
+
+    <section id="havelis">
+        <h2>Major Haveli Locations</h2>
+        <table class="location-table">
+            <thead><tr><th>Temple</th><th>City</th><th>Region</th></tr></thead>
+            <tbody>
+                <tr><td>Shri Nathji Temple</td><td>Nathdwara</td><td>Rajasthan</td></tr>
+                <tr><td>Dwarkadhishji</td><td>Mathura</td><td>UP</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="calendar">
+        <h2>Major Utsavs (Festivals)</h2>
+        <div class="grid-layout">
+            <div class="card"><h3>Shri Vallabh Jayanti</h3><p>April / May</p></div>
+            <div class="card"><h3>Janmashtami</h3><p>August</p></div>
+            <div class="card"><h3>Annakut</h3><p>Oct / Nov</p></div>
+        </div>
+    </section>
+
+    <section id="philosophy">
+        <h2>Shuddhadvaita</h2>
+        <p>The "Pure Non-Dualism" philosophy. It teaches that the soul (Jiva) is a part of God (Brahman), like a drop in the ocean.</p>
+    </section>
+
+    <section id="shop">
+        <h2>Seva Essentials</h2>
+        <div class="grid-layout">
+            <div class="card">
+                <h3>Sahitya Books</h3>
+                <a href="https://wa.me/919664515874?text=I%20want%20to%20buy%20Sahitya%20Books" class="buy-btn">Buy Now</a>
+            </div>
+            <div class="card">
+                <h3>Shringar Sets</h3>
+                <a href="https://wa.me/919664515874?text=I%20want%20to%20buy%20Shringar%20Sets" class="buy-btn">Buy Now</a>
+            </div>
+        </div>
+        <div style="background: #1a1a1a; color: white; padding: 30px; border-radius: 12px; margin-top: 40px; text-align: center;">
+            <h3>Support Digital UPI</h3>
+            <img src="donate.png" alt="Scan to Donate" style="width: 180px; margin: 20px 0; border-radius: 10px;">
+            <p style="color: var(--gold); font-weight: bold;">Scan & Donate</p>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2025 Pustimarg Portal | Jai Shri Krishna</p>
+</footer>
+
+<script>
+    function showPage(pageId) {
+        document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+        const target = document.getElementById(pageId);
+        if(target) target.classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
